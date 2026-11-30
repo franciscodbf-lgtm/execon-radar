@@ -1,6 +1,96 @@
 {
-  "generado": "2026-11-25T19:47:35.663Z",
+  "generado": "2026-11-30T23:09:46.726Z",
   "noticias": [
+    {
+      "titulo": "McDonald's cumple 40 años en Argentina y proyecta su mayor expansión de la última década",
+      "resumen": "McDonald's planifica su mayor expansión en Argentina con nuevas sucursales de gastronomía en los próximos años.",
+      "sector": "gastronomia",
+      "provincia": "Nacional",
+      "relevancia": 10,
+      "url": "https://www.lavoz.com.ar/negocios/mcdonalds-cumple-40-anos-argentina-proyecta-mayor-expansion-ultima-decada_0_fhensPBEOM.html",
+      "fecha": "2026-11-01"
+    },
+    {
+      "titulo": "Furor por Miniso en Mar del Plata: largas filas desde temprano por la apertura de su primera tienda",
+      "resumen": "Miniso abre su primer local en Mar del Plata, expandiendo su presencia retail en Argentina.",
+      "sector": "retail",
+      "provincia": "Buenos Aires",
+      "relevancia": 9,
+      "url": "https://www.0223.com.ar/nota/2026-11-30-14-2-0-furor-por-miniso-en-mar-del-plata-largas-filas-desde-temprano-por-la-apertura-de-su-primera-tienda",
+      "fecha": "2026-11-30"
+    },
+    {
+      "titulo": "La planta de envases de cartón de La Rioja cumple 40 años y cierra un ciclo de inversión de más de 30 millones de euros",
+      "resumen": "Planta industrial de envases de cartón en La Rioja completa inversión de 30 millones de euros en infraestructura manufacturera.",
+      "sector": "industrial",
+      "provincia": "La Rioja",
+      "relevancia": 9,
+      "url": "https://www.infobae.com/inhouse/2026/11/30/la-planta-de-envases-de-carton-de-la-rioja-cumple-40-anos-y-cierra-un-ciclo-de-inversion-de-mas-de-30-millones-de-euros/",
+      "fecha": "2026-11-30"
+    },
+    {
+      "titulo": "Investigación clínica: una oportunidad estratégica para el desarrollo de la Argentina",
+      "resumen": "Desarrollo de infraestructura para investigación clínica en Argentina como oportunidad de inversión en salud privada.",
+      "sector": "salud",
+      "provincia": "Nacional",
+      "relevancia": 7,
+      "url": "https://www.infobae.com/inhouse/2026/11/20/investigacion-clinica-una-oportunidad-estrategica-para-el-desarrollo-de-la-argentina/",
+      "fecha": "2026-11-20"
+    },
+    {
+      "titulo": "Mirtha Legrand recibió el alta del Sanatorio Mater Dei tras casi tres semanas internada",
+      "resumen": "Sanatorio Mater Dei, institución de salud privada en Argentina, operando con infraestructura de internación.",
+      "sector": "salud",
+      "provincia": "Buenos Aires",
+      "relevancia": 6,
+      "url": "https://www.infobae.com/teleshow/2026/10/06/mirtha-legrand-recibio-el-alta-del-sanatorio-mater-dei-tras-casi-tres-semanas-internada/",
+      "fecha": "2026-10-06"
+    },
+    {
+      "titulo": "La UBA prepara un evento a beneficio del Hospital de Clínicas que sorteará objetos donados por deportistas y artistas",
+      "resumen": "Hospital de Clínicas de la UBA, institución de salud privada en Buenos Aires con infraestructura de atención médica.",
+      "sector": "salud",
+      "provincia": "Buenos Aires",
+      "relevancia": 6,
+      "url": "https://www.infobae.com/sociedad/2026/11/11/la-uba-prepara-un-evento-a-beneficio-del-hospital-de-clinicas-que-sorteara-objetos-donados-por-deportistas-y-artistas/",
+      "fecha": "2026-11-11"
+    },
+    {
+      "titulo": "La seguridad jurídica es una condición central para atraer inversiones",
+      "resumen": "Análisis sobre condiciones para atraer inversiones en construcción y expansión física en Argentina.",
+      "sector": "oficinas",
+      "provincia": "Nacional",
+      "relevancia": 7,
+      "url": "https://www.perfil.com/comercial/la-seguridad-juridica-es-una-condicion-central-para-atraer-inversiones-a5zbC3u0TYkC",
+      "fecha": "2026-11-15"
+    },
+    {
+      "titulo": "Inversión Vaca Muerta: la inmobiliaria que saca provecho de ser jugador local",
+      "resumen": "Inmobiliaria argentina aprovecha oportunidades de inversión inmobiliaria y construcción en zona de Vaca Muerta.",
+      "sector": "oficinas",
+      "provincia": "Neuquén",
+      "relevancia": 7,
+      "url": "https://mase.lmneuquen.com/vaca-muerta/inversion-vaca-muerta-la-inmobiliaria-que-saca-provecho-ser-jugador-local-n1258231",
+      "fecha": "2026-11-20"
+    },
+    {
+      "titulo": "Por qué las elecciones en Argentina frenan la inversión",
+      "resumen": "Análisis sobre impacto de ciclo electoral en inversiones de construcción y expansión física en Argentina.",
+      "sector": "otros",
+      "provincia": "Nacional",
+      "relevancia": 6,
+      "url": "https://www.infobae.com/opinion/2026/11/29/por-que-las-elecciones-en-argentina-frenan-la-inversion/",
+      "fecha": "2026-11-29"
+    },
+    {
+      "titulo": "La carrera por el Empresario del Año 2026: conocé a los nominados por el máximo galardón",
+      "resumen": "Reconocimiento a empresarios destacados en Argentina con inversiones y expansión de negocios físicos.",
+      "sector": "otros",
+      "provincia": "Córdoba",
+      "relevancia": 5,
+      "url": "https://www.perfil.com/cordoba/la-carrera-por-el-empresario-del-ano-2026-conoce-a-los-nominados-por-el-maximo-galardon-arlbJ9I0HoEN",
+      "fecha": "2026-11-15"
+    },
     {
       "titulo": "Nuevo gigante del retail: De Narváez sumó como socio a José Luis Manzano para manejar las cadenas Dia y ChangoMás",
       "resumen": "Restructuración y expansión de las cadenas de retail Dia y ChangoMás bajo nuevo liderazgo en Argentina.",
@@ -810,96 +900,6 @@
       "relevancia": 5,
       "url": "https://www.infobae.com/peru/2026/07/10/optimismo-empresarial-se-dispara-expectativas-sobre-la-economia-vuelven-a-terreno-positivo/",
       "fecha": "2026-07-10"
-    },
-    {
-      "titulo": "Camiones y buses: tecnología para transformar producción y abastecimiento",
-      "resumen": "Nuevas tecnologías aplicadas a transporte de camiones y buses para mejorar logística.",
-      "sector": "logistica",
-      "provincia": "Nacional",
-      "relevancia": 6,
-      "url": "https://www.infobae.com/inhouse/2026/08/14/camiones-y-buses-como-trabaja-la-tecnologia-que-busca-transformar-la-produccion-y-el-abastecimiento/",
-      "fecha": "2026-08-14"
-    },
-    {
-      "titulo": "La UBA eligió nuevas autoridades en Medicina",
-      "resumen": "UBA elige nuevas autoridades en la Facultad de Medicina con primera mujer decana.",
-      "sector": "educacion",
-      "provincia": "Buenos Aires",
-      "relevancia": 5,
-      "url": "https://www.infobae.com/salud/2026/08/24/la-uba-eligio-nuevas-autoridades-en-medicina-por-primera-vez-una-mujer-sera-decana/",
-      "fecha": "2026-08-24"
-    },
-    {
-      "titulo": "Nuevo requisito obligatorio de bancos para depósitos en efectivo a partir del 1 de julio",
-      "resumen": "Bancos implementan nuevo requisito obligatorio para depósitos en efectivo a partir de julio.",
-      "sector": "banco",
-      "provincia": "Nacional",
-      "relevancia": 6,
-      "url": "https://www.infobae.com/mexico/2026/06/30/a-partir-de-que-monto-el-nuevo-requisito-obligatorio-de-los-bancos-para-poder-depositar-dinero-en-efectivo-a-partir-del-1-de-julio/",
-      "fecha": "2026-06-30"
-    },
-    {
-      "titulo": "La tienda china que es furor abre más sucursales y llega a la costa",
-      "resumen": "Cadena de retail chino expande su presencia física en Argentina con nuevas sucursales en zonas costeras.",
-      "sector": "retail",
-      "provincia": "Nacional",
-      "relevancia": 9,
-      "url": "https://www.iprofesional.com/negocios/460432-la-tienda-china-que-es-furor-abre-mas-sucursales-y-llega-a-la-costa",
-      "fecha": "2026-07-15"
-    },
-    {
-      "titulo": "Nuevo centro comercial en Cipolletti con Carrefour: inversión de US$30 millones",
-      "resumen": "Construcción de centro comercial en Río Negro con supermercado ancla Carrefour como parte de proyecto de US$30M.",
-      "sector": "retail",
-      "provincia": "Río Negro",
-      "relevancia": 10,
-      "url": "https://www.rionegro.com.ar/propiedades/presentan-el-proyecto-del-nuevo-centro-comercial-de-cipolletti-incluira-un-carrefour-y-preven-una-inversion-de-us30-millones-4681146/",
-      "fecha": "2026-08-10"
-    },
-    {
-      "titulo": "Una reconocida cadena gastronómica llegó a Junín con 80 nuevos puestos de trabajo",
-      "resumen": "Cadena gastronómica expande operaciones físicas en Junín con nueva sucursal.",
-      "sector": "gastronomia",
-      "provincia": "Buenos Aires",
-      "relevancia": 9,
-      "url": "https://www.infobae.com/inhouse/2026/08/13/una-reconocida-cadena-gastronomica-llego-a-junin-con-80-nuevos-puestos-de-trabajo/",
-      "fecha": "2026-08-13"
-    },
-    {
-      "titulo": "Miniso desembarca en Mar del Plata con su primer local fuera del AMBA",
-      "resumen": "Miniso abre su primera tienda física fuera del AMBA en Mar del Plata.",
-      "sector": "retail",
-      "provincia": "Buenos Aires",
-      "relevancia": 9,
-      "url": "https://www.iprofesional.com/negocios/462291-miniso-desembarca-en-mar-del-plata-con-su-primer-local-fuera-del-amba",
-      "fecha": "2026-08-13"
-    },
-    {
-      "titulo": "Skechers inauguró una nueva tienda en Buenos Aires y prepara más aperturas",
-      "resumen": "Skechers expande su presencia física en Argentina con nueva tienda en Buenos Aires.",
-      "sector": "retail",
-      "provincia": "Buenos Aires",
-      "relevancia": 8,
-      "url": "https://www.iprofesional.com/negocios/462286-skechers-inauguro-una-nueva-tienda-en-buenos-aires-y-prepara-mas-aperturas",
-      "fecha": "2026-08-13"
-    },
-    {
-      "titulo": "Furor por el skincare coreano: una reconocida marca internacional abrió un nuevo local en Buenos Aires",
-      "resumen": "Marca internacional de cosméticos coreana inaugura local físico en Buenos Aires.",
-      "sector": "retail",
-      "provincia": "Buenos Aires",
-      "relevancia": 8,
-      "url": "https://tn.com.ar/economia/2026/08/16/una-reconocida-marca-de-cosmetica-coreana-abrio-un-nuevo-local-en-un-barrio-porteno-donde-queda/",
-      "fecha": "2026-08-16"
-    },
-    {
-      "titulo": "Costantini reactiva en Catalinas su ambicioso proyecto de oficinas de US$ 400 millones",
-      "resumen": "Grupo Costantini reactiva construcción de complejo de oficinas de gran escala en Puerto Madero, Buenos Aires.",
-      "sector": "oficinas",
-      "provincia": "Buenos Aires",
-      "relevancia": 10,
-      "url": "https://www.forbesargentina.com/negocios/costantini-reactiva-catalinas-su-ambicioso-proyecto-oficinas-us-400-millones-n93008",
-      "fecha": "2026-08-01"
     }
   ]
 }
