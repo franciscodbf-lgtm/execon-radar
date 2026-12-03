@@ -1,6 +1,33 @@
 {
-  "generado": "2026-11-30T23:09:46.726Z",
+  "generado": "2026-12-03T12:19:01.016Z",
   "noticias": [
+    {
+      "titulo": "McDonald's cumple 40 años en Argentina y apuesta a crecer en 2027",
+      "resumen": "McDonald's planea expandirse a nuevas ciudades en Argentina y refuerza alianza con YPF para abrir locales en estaciones de servicio.",
+      "sector": "gastronomia",
+      "provincia": "Nacional",
+      "relevancia": 9,
+      "url": "https://infonegocios.info/y-ademas/mcdonald-s-cumple-40-anos-en-argentina-y-apuesta-a-crecer-en-2027-el-plan-suma-nuevas-ciudades-y-la-alianza-con-ypf",
+      "fecha": "2026-11-27"
+    },
+    {
+      "titulo": "Un gigante británico de oficinas flexibles busca edificios en Argentina e invertirá US$ 20 millones",
+      "resumen": "Empresa británica de espacios de oficinas flexibles invierte US$20 millones en Argentina buscando ubicaciones estratégicas.",
+      "sector": "oficinas",
+      "provincia": "Nacional",
+      "relevancia": 9,
+      "url": "https://www.clarin.com/propiedades/gigante-britanico-oficinas-flexibles-busca-edificios-argentina-invertira-us-20-millones_0_AgLPVYVprP.html",
+      "fecha": "2026-11-27"
+    },
+    {
+      "titulo": "La Noche de la UBA: recaudaron más de 2,2 millones de dólares para equipar al Hospital de Clínicas",
+      "resumen": "Se recaudan fondos para equipamiento e infraestructura del Hospital de Clínicas de la UBA en Buenos Aires.",
+      "sector": "salud",
+      "provincia": "Buenos Aires",
+      "relevancia": 8,
+      "url": "https://www.infobae.com/educacion/2026/11/13/la-noche-de-la-uba-recaudaron-mas-de-22-millones-de-dolares-para-equipar-al-hospital-de-clinicas/",
+      "fecha": "2026-11-13"
+    },
     {
       "titulo": "McDonald's cumple 40 años en Argentina y proyecta su mayor expansión de la última década",
       "resumen": "McDonald's planifica su mayor expansión en Argentina con nuevas sucursales de gastronomía en los próximos años.",
@@ -873,33 +900,6 @@
       "relevancia": 6,
       "url": "https://www.clarin.com/servicios/nafta-gasoil-rebajas-30-dan-ypf-shell-axion-puma-julio-2026_0_XfRkGom82H.html",
       "fecha": "2026-07-01"
-    },
-    {
-      "titulo": "La argentina Latto Helados desembarca en España",
-      "resumen": "Latto Helados abre su primera heladería en Madrid, expandiendo presencia internacional.",
-      "sector": "gastronomia",
-      "provincia": "Nacional",
-      "relevancia": 5,
-      "url": "https://www.infobae.com/america/agencias/2026/08/12/la-argentina-latto-helados-desembarca-en-espana-con-su-primera-heladeria-en-madrid/",
-      "fecha": "2026-08-12"
-    },
-    {
-      "titulo": "Hospital de Clínicas: cayeron 30% las donaciones de sangre",
-      "resumen": "Hospital de Clínicas reporta caída significativa en donaciones de sangre.",
-      "sector": "salud",
-      "provincia": "Buenos Aires",
-      "relevancia": 4,
-      "url": "https://www.filo.news/noticia/2026/07/29/hospital-de-clinicas-cayeron-30-las-donaciones-de-sangre",
-      "fecha": "2026-07-29"
-    },
-    {
-      "titulo": "Optimismo empresarial se dispara en Perú",
-      "resumen": "Expectativas empresariales vuelven a terreno positivo en la región.",
-      "sector": "otros",
-      "provincia": "Nacional",
-      "relevancia": 5,
-      "url": "https://www.infobae.com/peru/2026/07/10/optimismo-empresarial-se-dispara-expectativas-sobre-la-economia-vuelven-a-terreno-positivo/",
-      "fecha": "2026-07-10"
     }
   ]
 }
