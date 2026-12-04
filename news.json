@@ -1,6 +1,15 @@
 {
-  "generado": "2026-12-03T12:19:01.016Z",
+  "generado": "2026-12-04T18:46:42.865Z",
   "noticias": [
+    {
+      "titulo": "La cadena de parrillas que es furor en Estados Unidos llega a la Argentina con grandes planes",
+      "resumen": "Baires Grill abre nuevas sucursales físicas en Argentina con concepto de parrilla premium.",
+      "sector": "gastronomia",
+      "provincia": "Buenos Aires",
+      "relevancia": 9,
+      "url": "https://eleconomista.com.ar/actualidad/baires-grill-argentina-cuanto-cuesta-comer-donde-abrira-locales-n100160",
+      "fecha": "2026-01-15"
+    },
     {
       "titulo": "McDonald's cumple 40 años en Argentina y apuesta a crecer en 2027",
       "resumen": "McDonald's planea expandirse a nuevas ciudades en Argentina y refuerza alianza con YPF para abrir locales en estaciones de servicio.",
@@ -891,15 +900,6 @@
       "relevancia": 8,
       "url": "https://www.perfil.com/noticias/economia/el-gobierno-aprobo-un-nuevo-rigi-para-producir-litio-en-catamarca-inversion-por-us-709-millones.phtml",
       "fecha": "2026-08-14"
-    },
-    {
-      "titulo": "Nafta y gasoil: las rebajas de hasta 30% que dan YPF, Shell, Axion y Puma en julio 2026",
-      "resumen": "Cadenas de estaciones de servicio YPF, Shell, Axion y Puma ofrecen rebajas en combustibles.",
-      "sector": "otros",
-      "provincia": "Nacional",
-      "relevancia": 6,
-      "url": "https://www.clarin.com/servicios/nafta-gasoil-rebajas-30-dan-ypf-shell-axion-puma-julio-2026_0_XfRkGom82H.html",
-      "fecha": "2026-07-01"
     }
   ]
 }
