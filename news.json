@@ -1,6 +1,24 @@
 {
-  "generado": "2026-12-04T18:46:42.865Z",
+  "generado": "2026-12-07T23:38:51.416Z",
   "noticias": [
+    {
+      "titulo": "Otro modelo en salud: el hospital municipal del interior cordobés que gestionará una clínica de la Capital",
+      "resumen": "Clínica privada expandirá operaciones en Córdoba con gestión de infraestructura hospitalaria.",
+      "sector": "salud",
+      "provincia": "Córdoba",
+      "relevancia": 8,
+      "url": "https://www.lavoz.com.ar/ciudadanos/modelo-salud-hospital-municipal-interior-cordobes-gestionara-clinica-capital_0_3DpKuvQzRF.html",
+      "fecha": "2026-12-01"
+    },
+    {
+      "titulo": "La firma de arquitectura más grande del mundo llegó a la Argentina: qué zonas de Buenos Aires ve con mayor potencial inmobiliario",
+      "resumen": "Estudio de arquitectura global se establece en Argentina identificando oportunidades de desarrollo inmobiliario.",
+      "sector": "oficinas",
+      "provincia": "Buenos Aires",
+      "relevancia": 9,
+      "url": "https://www.clarin.com/propiedades/firma-arquitectura-grande-mundo-llego-argentina-zonas-buenos-aires-ve-mayor-potencial-inmobiliario_0_iCsuLz3mbq.html",
+      "fecha": "2026-12-04"
+    },
     {
       "titulo": "La cadena de parrillas que es furor en Estados Unidos llega a la Argentina con grandes planes",
       "resumen": "Baires Grill abre nuevas sucursales físicas en Argentina con concepto de parrilla premium.",
@@ -882,24 +900,6 @@
       "relevancia": 7,
       "url": "https://www.perfil.com/noticias/cordoba/cordoba-se-afianza-como-referente-en-investigacion-clinica-y-busca-atraer-nuevas-inversiones.phtml",
       "fecha": "2026-08-01"
-    },
-    {
-      "titulo": "Nueva central nuclear en Atucha: Meitner Energy promete invertir USD 1.200 millones",
-      "resumen": "Meitner Energy invertirá USD 1.200 millones en construcción de nueva central nuclear en Atucha.",
-      "sector": "energia",
-      "provincia": "Buenos Aires",
-      "relevancia": 10,
-      "url": "https://mase.lmneuquen.com/energia/nueva-central-nuclear-atucha-meitner-energy-promete-invertir-usd-1200-millones-n1244635",
-      "fecha": "2026-08-21"
-    },
-    {
-      "titulo": "El Gobierno aprobó un nuevo RIGI para producir litio en Catamarca",
-      "resumen": "Aprobación de RIGI para inversión de USD 709 millones en producción de litio en Catamarca.",
-      "sector": "industrial",
-      "provincia": "Catamarca",
-      "relevancia": 8,
-      "url": "https://www.perfil.com/noticias/economia/el-gobierno-aprobo-un-nuevo-rigi-para-producir-litio-en-catamarca-inversion-por-us-709-millones.phtml",
-      "fecha": "2026-08-14"
     }
   ]
 }
