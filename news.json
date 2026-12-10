@@ -1,6 +1,51 @@
 {
-  "generado": "2026-12-07T23:38:51.416Z",
+  "generado": "2026-12-10T00:38:14.865Z",
   "noticias": [
+    {
+      "titulo": "Un mayorista líder en la Argentina inaugura en Escobar su tienda 3.0",
+      "resumen": "Mayorista argentino abre nueva sucursal retail de formato innovador en Escobar.",
+      "sector": "retail",
+      "provincia": "Buenos Aires",
+      "relevancia": 9,
+      "url": "https://www.infobae.com/inhouse/2026/12/03/un-mayorista-lider-en-la-argentina-inaugura-en-escobar-su-tienda-30/",
+      "fecha": "2026-12-03"
+    },
+    {
+      "titulo": "Coworking: cómo es el nuevo modelo de oficinas de La Maquinita",
+      "resumen": "La Maquinita inaugura nuevo espacio de coworking con modelo innovador de oficinas en Argentina.",
+      "sector": "oficinas",
+      "provincia": "Nacional",
+      "relevancia": 8,
+      "url": "https://www.iprofesional.com/negocios/471212-coworking-como-es-el-nuevo-modelo-de-oficinas-de-la-maquinita",
+      "fecha": "2026-11-27"
+    },
+    {
+      "titulo": "Cargas críticas: la logística que pone orden en el caos de los grandes proyectos",
+      "resumen": "Empresa de logística argentina especializada en cargas críticas para grandes proyectos de construcción.",
+      "sector": "logistica",
+      "provincia": "Nacional",
+      "relevancia": 7,
+      "url": "https://www.infobae.com/movant/2026/11/27/cargas-criticas-la-logistica-que-pone-orden-en-el-caos-de-los-grandes-proyectos/",
+      "fecha": "2026-11-27"
+    },
+    {
+      "titulo": "Grupo ST acordó la compra de Parakeet Capital y Neuquén Pymes SGR para ampliar su oferta financiera",
+      "resumen": "Grupo ST expande sus operaciones financieras en Neuquén con adquisiciones estratégicas.",
+      "sector": "banco",
+      "provincia": "Neuquén",
+      "relevancia": 6,
+      "url": "https://www.infobae.com/economia/networking/2026/12/04/grupo-st-acordo-la-compra-de-parakeet-capital-y-neuquen-pymes-sgr-para-ampliar-su-oferta-financiera/",
+      "fecha": "2026-12-04"
+    },
+    {
+      "titulo": "Argentina exportará ingeniería nuclear a Canadá y el mundo",
+      "resumen": "Argentina desarrolla capacidad de exportación de ingeniería y tecnología nuclear industrial.",
+      "sector": "industrial",
+      "provincia": "Nacional",
+      "relevancia": 7,
+      "url": "https://www.iprofesional.com/energia/470187-argentina-exportara-ingenieria-nuclear-a-canada-y-el-mundo",
+      "fecha": "2026-11-20"
+    },
     {
       "titulo": "Otro modelo en salud: el hospital municipal del interior cordobés que gestionará una clínica de la Capital",
       "resumen": "Clínica privada expandirá operaciones en Córdoba con gestión de infraestructura hospitalaria.",
@@ -855,51 +900,6 @@
       "relevancia": 7,
       "url": "https://www.infobae.com/economia/2026/09/02/una-historica-cadena-de-electrodomesticos-cerro-20-sucursales-y-hay-decenas-de-despidos/",
       "fecha": "2026-09-02"
-    },
-    {
-      "titulo": "La cadena gastronómica vinculada al hijo de Patricia Bullrich cerró un local clave en CABA",
-      "resumen": "Cadena gastronómica cierra sucursal principal en Ciudad Autónoma de Buenos Aires.",
-      "sector": "gastronomia",
-      "provincia": "Buenos Aires",
-      "relevancia": 6,
-      "url": "https://www.iprofesional.com/negocios/461250-la-cadena-gastronomica-vinculada-al-hijo-de-patricia-bullrich-cerro-un-local-clave-en-caba",
-      "fecha": "2026-08-15"
-    },
-    {
-      "titulo": "La reconocida marca británica de ropa que ya vende en la Argentina y abrirá un local en un shopping de Buenos Aires",
-      "resumen": "Marca de ropa británica abre tienda física en shopping de Buenos Aires.",
-      "sector": "retail",
-      "provincia": "Buenos Aires",
-      "relevancia": 8,
-      "url": "https://tn.com.ar/economia/2026/08/30/una-reconocida-marca-de-ropa-britanica-llego-al-pais-ya-abrio-su-tienda-online-y-prepara-su-desembarco-en-un-shopping/",
-      "fecha": "2026-08-30"
-    },
-    {
-      "titulo": "Sanatorio Regional desembarca en Maipú con una nueva sede y más de 30 especialidades médicas",
-      "resumen": "Sanatorio Regional abre nueva sucursal en Maipú con infraestructura para 30+ especialidades médicas.",
-      "sector": "salud",
-      "provincia": "Mendoza",
-      "relevancia": 9,
-      "url": "https://www.losandes.com.ar/empresas-y-negocios/sanatorio-regional-desembarca-maipu-una-nueva-sede-y-mas-30-especialidades-medicas-n6001854",
-      "fecha": "2026-08-15"
-    },
-    {
-      "titulo": "La tradicional marca británica de ropa Fred Perry llega a la Argentina: cómo será su desembarco",
-      "resumen": "Fred Perry, marca internacional de retail, se expande a Argentina con nueva estrategia de locales físicos.",
-      "sector": "retail",
-      "provincia": "Nacional",
-      "relevancia": 8,
-      "url": "https://www.infobae.com/economia/2026/07/29/la-tradicional-marca-britanica-de-ropa-fred-perry-llega-a-la-argentina-como-sera-su-desembarco",
-      "fecha": "2026-07-29"
-    },
-    {
-      "titulo": "Córdoba se afianza como referente en investigación clínica y busca atraer nuevas inversiones",
-      "resumen": "Córdoba impulsa nuevas inversiones en infraestructura de investigación clínica y salud privada.",
-      "sector": "salud",
-      "provincia": "Córdoba",
-      "relevancia": 7,
-      "url": "https://www.perfil.com/noticias/cordoba/cordoba-se-afianza-como-referente-en-investigacion-clinica-y-busca-atraer-nuevas-inversiones.phtml",
-      "fecha": "2026-08-01"
     }
   ]
 }
