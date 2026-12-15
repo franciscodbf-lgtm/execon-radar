@@ -1,6 +1,24 @@
 {
-  "generado": "2026-12-10T00:38:14.865Z",
+  "generado": "2026-12-15T07:23:59.643Z",
   "noticias": [
+    {
+      "titulo": "McDonald's cierra 2026 con ocho aperturas y más de 485 puestos de trabajo generados en Argentina",
+      "resumen": "McDonald's abre 8 nuevos locales en Argentina durante 2026, expandiendo su presencia física en el país.",
+      "sector": "gastronomia",
+      "provincia": "Nacional",
+      "relevancia": 9,
+      "url": "https://www.cronista.com/brand-strategy/inversion-y-empleo-mcdonalds-cierra-2026-con-ocho-aperturas-y-mas-de-485-puestos-de-trabajo-generados-en-argentina/",
+      "fecha": "2026-12-31"
+    },
+    {
+      "titulo": "H&M desembarca en la Argentina y elige Alto Palermo para su primera tienda",
+      "resumen": "H&M abre su primer local en Argentina en el shopping Alto Palermo, marcando su entrada al mercado retail local.",
+      "sector": "retail",
+      "provincia": "Buenos Aires",
+      "relevancia": 10,
+      "url": "https://mercado.com.ar/protagonistas/hm-desembarca-en-la-argentina-y-elige-alto-palermo-para-su-primera-tienda",
+      "fecha": "2026-11-15"
+    },
     {
       "titulo": "Un mayorista líder en la Argentina inaugura en Escobar su tienda 3.0",
       "resumen": "Mayorista argentino abre nueva sucursal retail de formato innovador en Escobar.",
@@ -882,24 +900,6 @@
       "relevancia": 8,
       "url": "https://www.infobae.com/economia/2026/07/29/la-tradicional-marca-britanica-de-ropa-fred-perry-llega-a-la-argentina-como-sera-su-desembarco",
       "fecha": "2026-07-29"
-    },
-    {
-      "titulo": "Lucky Brand desembarca en Argentina con su propia tienda",
-      "resumen": "Lucky Brand, marca internacional, abre tienda física propia en Argentina para comercializar indumentaria.",
-      "sector": "retail",
-      "provincia": "Buenos Aires",
-      "relevancia": 8,
-      "url": "https://www.0223.com.ar/nota/2026-7-17-16-15-14-lucky-brand-desembarca-en-argentina-con-su-propia-tienda-y-remeras-desde-50-000",
-      "fecha": "2026-07-17"
-    },
-    {
-      "titulo": "Una histórica cadena de electrodomésticos cerró 20 sucursales",
-      "resumen": "Cadena de retail de electrodomésticos cierra 20 sucursales físicas en Argentina.",
-      "sector": "retail",
-      "provincia": "Nacional",
-      "relevancia": 7,
-      "url": "https://www.infobae.com/economia/2026/09/02/una-historica-cadena-de-electrodomesticos-cerro-20-sucursales-y-hay-decenas-de-despidos/",
-      "fecha": "2026-09-02"
     }
   ]
 }
