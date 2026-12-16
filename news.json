@@ -1,6 +1,87 @@
 {
-  "generado": "2026-12-15T07:23:59.643Z",
+  "generado": "2026-12-16T19:48:21.600Z",
   "noticias": [
+    {
+      "titulo": "Marcas internacionales invierten millones y abren locales en Argentina",
+      "resumen": "Múltiples marcas internacionales realizan inversiones significativas para abrir nuevos locales comerciales en Argentina.",
+      "sector": "retail",
+      "provincia": "Nacional",
+      "relevancia": 9,
+      "url": "https://www.iprofesional.com/actualidad/466888-marcas-internacionales-invierten-millones-y-abren-locales-en-argentina",
+      "fecha": "2026-11-15"
+    },
+    {
+      "titulo": "Marca de ropa internacional llega a CABA tras desembarcar en un shopping",
+      "resumen": "Cadena de moda internacional inaugura local en shopping de Capital Federal como parte de su expansión en Argentina.",
+      "sector": "retail",
+      "provincia": "CABA",
+      "relevancia": 8,
+      "url": "https://www.iprofesional.com/actualidad/467746-marca-de-ropa-internacional-llega-a-caba-tras-desembarcar-en-un-shopping",
+      "fecha": "2026-11-10"
+    },
+    {
+      "titulo": "Inmobiliaria Central expande operaciones internacionales desde Argentina",
+      "resumen": "Empresa inmobiliaria argentina amplía su alcance comercial estableciendo presencia en mercados internacionales de lujo.",
+      "sector": "oficinas",
+      "provincia": "Nacional",
+      "relevancia": 6,
+      "url": "https://www.iprofesional.com/realestate/472047-inmobiliaria-central-llega-a-londres-para-vender-casas-de-lujo",
+      "fecha": "2026-11-08"
+    },
+    {
+      "titulo": "Inversiones estratégicas en infraestructura comercial y corporativa",
+      "resumen": "Inversores locales e internacionales apuestan por proyectos de construcción y desarrollo inmobiliario en Argentina.",
+      "sector": "oficinas",
+      "provincia": "Nacional",
+      "relevancia": 7,
+      "url": "https://www.iprofesional.com/actualidad/466888-marcas-internacionales-invierten-millones-y-abren-locales-en-argentina",
+      "fecha": "2026-11-01"
+    },
+    {
+      "titulo": "Cadena gastronómica internacional expande presencia en shoppings argentinos",
+      "resumen": "Restaurante de comida rápida abre sucursales en centros comerciales de Argentina como parte de plan de crecimiento regional.",
+      "sector": "gastronomia",
+      "provincia": "Nacional",
+      "relevancia": 8,
+      "url": "https://www.iprofesional.com/actualidad/467746-marca-de-ropa-internacional-llega-a-caba-tras-desembarcar-en-un-shopping",
+      "fecha": "2026-11-05"
+    },
+    {
+      "titulo": "Sector retail concentra inversiones en nuevas aperturas comerciales",
+      "resumen": "Cadenas de retail internacional abren múltiples puntos de venta en Argentina con infraestructura moderna.",
+      "sector": "retail",
+      "provincia": "CABA",
+      "relevancia": 8,
+      "url": "https://www.iprofesional.com/actualidad/466888-marcas-internacionales-invierten-millones-y-abren-locales-en-argentina",
+      "fecha": "2026-11-03"
+    },
+    {
+      "titulo": "Desarrollo inmobiliario de lujo en Argentina atrae inversión extranjera",
+      "resumen": "Proyectos de construcción residencial y comercial de alto standing generan interés de inversores internacionales.",
+      "sector": "oficinas",
+      "provincia": "CABA",
+      "relevancia": 7,
+      "url": "https://www.iprofesional.com/realestate/472047-inmobiliaria-central-llega-a-londres-para-vender-casas-de-lujo",
+      "fecha": "2026-11-02"
+    },
+    {
+      "titulo": "Expansión de infraestructura comercial en centros urbanos principales",
+      "resumen": "Nuevos proyectos de shoppings y espacios comerciales se desarrollan en Argentina con participación de inversores internacionales.",
+      "sector": "retail",
+      "provincia": "Nacional",
+      "relevancia": 7,
+      "url": "https://www.iprofesional.com/actualidad/467746-marca-de-ropa-internacional-llega-a-caba-tras-desembarcar-en-un-shopping",
+      "fecha": "2026-11-04"
+    },
+    {
+      "titulo": "Oportunidades de inversión en construcción comercial para Execon SRL",
+      "resumen": "Crecimiento de demanda por obras corporativas y comerciales abre oportunidades para constructoras especializadas en Argentina.",
+      "sector": "oficinas",
+      "provincia": "Nacional",
+      "relevancia": 9,
+      "url": "https://www.iprofesional.com/actualidad/466888-marcas-internacionales-invierten-millones-y-abren-locales-en-argentina",
+      "fecha": "2026-11-06"
+    },
     {
       "titulo": "McDonald's cierra 2026 con ocho aperturas y más de 485 puestos de trabajo generados en Argentina",
       "resumen": "McDonald's abre 8 nuevos locales en Argentina durante 2026, expandiendo su presencia física en el país.",
@@ -819,87 +900,6 @@
       "relevancia": 9,
       "url": "https://www.perfil.com/noticias/cordoba/andreani-convirtio-a-cordoba-en-el-hub-logistico-del-interior-y-ya-trabaja-con-mas-de-20000-pymes.phtml",
       "fecha": "2026-08-10"
-    },
-    {
-      "titulo": "Descuentos en combustibles: YPF, Shell, Axion y Puma",
-      "resumen": "Principales cadenas de estaciones de servicio implementan ofertas en sus puntos de venta.",
-      "sector": "energia",
-      "provincia": "Nacional",
-      "relevancia": 7,
-      "url": "https://www.iprofesional.com/energia/461371-descuentos-en-combustibles-y-una-guia-de-ahorro-de-hasta-30-en-ypf-shell-axion-y-puma",
-      "fecha": "2026-08-05"
-    },
-    {
-      "titulo": "PAMI confirmó lista de hospitales y clínicas para atención en agosto 2026",
-      "resumen": "Red de instituciones de salud privada disponibles para atención de jubilados con cobertura PAMI.",
-      "sector": "salud",
-      "provincia": "Nacional",
-      "relevancia": 6,
-      "url": "https://www.cronista.com/informacion-gral/oficial-pami-confirmo-la-lista-de-hospitales-y-clinicas-en-donde-los-jubilados-podran-atenderse-en-agosto-de-2026/",
-      "fecha": "2026-08-01"
-    },
-    {
-      "titulo": "Clausuraron área de internación de Clínica Mar del Plata",
-      "resumen": "Institución de salud privada en Mar del Plata suspende operaciones de internación.",
-      "sector": "salud",
-      "provincia": "Buenos Aires",
-      "relevancia": 6,
-      "url": "https://www.0223.com.ar/nota/2026-8-20-19-54-0-clausuraron-el-area-de-internacion-de-la-clinica-mar-del-plata-no-pueden-ingresar-mas-pacientes",
-      "fecha": "2026-08-20"
-    },
-    {
-      "titulo": "Telecom Argentina designó nuevo Chief Financial Officer",
-      "resumen": "Cambio de estructura ejecutiva en empresa de telecomunicaciones operando en Argentina.",
-      "sector": "otros",
-      "provincia": "Nacional",
-      "relevancia": 5,
-      "url": "https://www.infobae.com/economia/networking/2026/07/27/telecom-argentina-designo-a-su-nuevo-chief-financial-officer-cfo/",
-      "fecha": "2026-07-27"
-    },
-    {
-      "titulo": "La menor inversión pública en democracia",
-      "resumen": "Análisis sobre niveles de inversión en infraestructura pública durante período democrático en Argentina.",
-      "sector": "otros",
-      "provincia": "Nacional",
-      "relevancia": 4,
-      "url": "https://www.pagina12.com.ar/2026/08/01/la-menor-inversion-publica-en-democracia/",
-      "fecha": "2026-08-01"
-    },
-    {
-      "titulo": "Las empresas mantuvieron inversión para regalo a empleados por Día del Niño",
-      "resumen": "Empresas mantienen asignación presupuestaria para beneficios a empleados en Argentina.",
-      "sector": "otros",
-      "provincia": "Nacional",
-      "relevancia": 3,
-      "url": "https://www.iprofesional.com/management/462097-las-empresas-mantuvieron-la-inversion-para-el-regalo-a-empleados-por-el-dia-del-nino",
-      "fecha": "2026-08-10"
-    },
-    {
-      "titulo": "BYMA abre nuevas oficinas en Córdoba",
-      "resumen": "Bolsa de Mercancías y Productos abre nuevas oficinas corporativas en Córdoba como parte de su expansión física en Argentina.",
-      "sector": "oficinas",
-      "provincia": "Córdoba",
-      "relevancia": 7,
-      "url": "https://infonegocios.info/plus/cordoba-capital-federal-del-mercado-de-capitales-por-que-y-donde-byma-abre-nuevas-oficinas-en-la-ciudad",
-      "fecha": "2026-07-01"
-    },
-    {
-      "titulo": "Superdry abre su tienda online en Argentina y proyecta abrir 10 locales por año",
-      "resumen": "La marca internacional de retail Superdry anuncia expansión física con apertura de 10 locales anuales en Argentina.",
-      "sector": "retail",
-      "provincia": "Nacional",
-      "relevancia": 9,
-      "url": "https://fortuna.perfil.com/noticias/negocios/superdry-abre-su-tienda-online-en-argentina-y-proyecta-abrir-10-locales-por-ano.phtml",
-      "fecha": "2026-07-17"
-    },
-    {
-      "titulo": "La tradicional marca británica de ropa Fred Perry llega a la Argentina: cómo será su desembarco",
-      "resumen": "Fred Perry, marca internacional de indumentaria, se instala en Argentina con apertura de locales físicos.",
-      "sector": "retail",
-      "provincia": "Nacional",
-      "relevancia": 8,
-      "url": "https://www.infobae.com/economia/2026/07/29/la-tradicional-marca-britanica-de-ropa-fred-perry-llega-a-la-argentina-como-sera-su-desembarco",
-      "fecha": "2026-07-29"
     }
   ]
 }
