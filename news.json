@@ -1,6 +1,87 @@
 {
-  "generado": "2026-12-16T19:48:21.600Z",
+  "generado": "2026-12-18T16:05:06.940Z",
   "noticias": [
+    {
+      "titulo": "Carrefour suma locales 24 horas y entregas por Mercado Libre",
+      "resumen": "Carrefour expande su presencia en Argentina con apertura de nuevos locales 24 horas e integración logística.",
+      "sector": "retail",
+      "provincia": "Nacional",
+      "relevancia": 9,
+      "url": "https://www.iprofesional.com/negocios/472509-carrefour-suma-locales-24-horas-y-entregas-por-mercado-libre",
+      "fecha": "2026-11-08"
+    },
+    {
+      "titulo": "Natura sale de los shoppings y abre sus primeras tiendas en las calles de Argentina",
+      "resumen": "Natura abre tiendas de retail de formato street level en diferentes ciudades argentinas.",
+      "sector": "retail",
+      "provincia": "Nacional",
+      "relevancia": 9,
+      "url": "https://www.iprofesional.com/negocios/469277-natura-sale-de-shoppings-y-abre-primeras-tiendas-en-calles-argentina",
+      "fecha": "2026-11-07"
+    },
+    {
+      "titulo": "La marca uruguaya Indian avanza hacia los 20 locales en Argentina: qué ciudades suma",
+      "resumen": "Indian expande su red de locales comerciales a nuevas ciudades argentinas.",
+      "sector": "retail",
+      "provincia": "Nacional",
+      "relevancia": 8,
+      "url": "https://www.iprofesional.com/negocios/472514-la-marca-uruguaya-indian-avanza-hacia-los-20-locales-en-argentina-que-ciudades-suma",
+      "fecha": "2026-11-09"
+    },
+    {
+      "titulo": "Mercado Libre inauguró su mayor centro logístico de la Argentina, con una inversión de US$115 millones",
+      "resumen": "Mercado Libre invierte US$115 millones en construcción del mayor centro logístico del país.",
+      "sector": "logistica",
+      "provincia": "Nacional",
+      "relevancia": 10,
+      "url": "https://www.lanacion.com.ar/economia/negocios/mercado-libre-inauguro-su-mayor-centro-logistico-de-la-argentina-con-una-inversion-de-us115-millones-nid27102026/",
+      "fecha": "2026-10-27"
+    },
+    {
+      "titulo": "La salud privada, en alerta por sus deudas: impacto en clínicas privadas",
+      "resumen": "Situación crítica de clínicas privadas en Argentina genera riesgo para expansión de infraestructura sanitaria.",
+      "sector": "salud",
+      "provincia": "Nacional",
+      "relevancia": 7,
+      "url": "https://www.infobae.com/politica/2026/11/12/la-salud-privada-en-alerta-por-sus-deudas-si-das-de-baja-la-emergencia-sanitaria-arca-ejecuta-a-mas-de-cinco-mil-clinicas/",
+      "fecha": "2026-11-12"
+    },
+    {
+      "titulo": "La UBA hizo su subasta para poder equipar al Hospital de Clínicas",
+      "resumen": "UBA implementa plan de equipamiento y mejora del Hospital de Clínicas mediante subastas.",
+      "sector": "salud",
+      "provincia": "Buenos Aires",
+      "relevancia": 7,
+      "url": "https://www.pagina12.com.ar/2026/11/13/la-uba-hizo-su-subasta-para-poder-equipar-al-hospital-de-clinicas/",
+      "fecha": "2026-11-13"
+    },
+    {
+      "titulo": "Desactivaron un paquete con explosivos en el edificio central de YPF",
+      "resumen": "Incidente de seguridad en sede central de YPF que evidencia importancia de infraestructura corporativa robusta.",
+      "sector": "oficinas",
+      "provincia": "Buenos Aires",
+      "relevancia": 6,
+      "url": "https://www.infobae.com/sociedad/policiales/2026/12/18/desactivaron-un-paquete-con-explosivos-en-el-edificio-central-de-ypf/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "titulo": "Consumo estancado, compras y más competencia",
+      "resumen": "Análisis del sector retail argentino con impacto en decisiones de expansión física de cadenas comerciales.",
+      "sector": "retail",
+      "provincia": "Nacional",
+      "relevancia": 7,
+      "url": "https://www.lanacion.com.ar/economia/negocios/consumo-estancado-compras-y-mas-competencia-nid21112026/",
+      "fecha": "2026-11-21"
+    },
+    {
+      "titulo": "Alerta bancos: qué pasará si Mercado Pago se queda con cuentas sueldo",
+      "resumen": "Transformación del sector financiero argentino con implicancias en infraestructura de sucursales bancarias.",
+      "sector": "banco",
+      "provincia": "Nacional",
+      "relevancia": 7,
+      "url": "https://www.iprofesional.com/finanzas/467854-alerta-bancos-que-pasara-si-mercado-pago-se-queda-con-cuentas-sueldo",
+      "fecha": "2026-11-08"
+    },
     {
       "titulo": "Marcas internacionales invierten millones y abren locales en Argentina",
       "resumen": "Múltiples marcas internacionales realizan inversiones significativas para abrir nuevos locales comerciales en Argentina.",
@@ -819,87 +900,6 @@
       "relevancia": 8,
       "url": "https://www.infobae.com/economia/2026/07/29/la-tradicional-marca-britanica-de-ropa-fred-perry-llega-a-la-argentina-como-sera-su-desembarco/",
       "fecha": "2026-07-29"
-    },
-    {
-      "titulo": "Nuevos polos inmobiliarios industriales en Argentina",
-      "resumen": "Empresas invierten en nuevos polos inmobiliarios industriales para mega proyectos de construcción en Argentina.",
-      "sector": "industrial",
-      "provincia": "Nacional",
-      "relevancia": 9,
-      "url": "https://www.cronista.com/negocios/el-nuevo-mapa-industrial-los-polos-inmobiliarios-que-las-empresas-eligen-para-sus-mega-inversiones/",
-      "fecha": "2026-08-28"
-    },
-    {
-      "titulo": "YPF continúa operaciones de estaciones de servicio en Argentina",
-      "resumen": "YPF mantiene su red de estaciones de servicio operativas en territorio argentino.",
-      "sector": "energia",
-      "provincia": "Nacional",
-      "relevancia": 7,
-      "url": "https://www.iprofesional.com/management/460199-cuanto-cobra-un-playero-de-ypf-en-agosto-2026",
-      "fecha": "2026-08-15"
-    },
-    {
-      "titulo": "Sector salud privada recibe apoyo del Gobierno para evitar cierres",
-      "resumen": "El Gobierno frena embargos a clínicas privadas en Argentina, favoreciendo inversión en infraestructura sanitaria.",
-      "sector": "salud",
-      "provincia": "Nacional",
-      "relevancia": 7,
-      "url": "https://www.iprofesional.com/negocios/461235-salud-privada-alivio-fiscal-clinicas-evitan-cierres-embargos-frenados-julio-2026",
-      "fecha": "2026-08-10"
-    },
-    {
-      "titulo": "Marca internacional de ropa llega a Argentina con presencia física",
-      "resumen": "Nueva marca de ropa internacional desembarca en Argentina con aperturas de tiendas retail.",
-      "sector": "retail",
-      "provincia": "Buenos Aires",
-      "relevancia": 7,
-      "url": "https://www.iprofesional.com/actualidad/463513-marca-de-ropa-internacional-llega-al-pais-con-precios-como-en-europa",
-      "fecha": "2026-09-05"
-    },
-    {
-      "titulo": "Clínica Mar del Plata en operación con infraestructura sanitaria",
-      "resumen": "Clínica privada en Mar del Plata continúa con instalaciones sanitarias en Argentina.",
-      "sector": "salud",
-      "provincia": "Buenos Aires",
-      "relevancia": 6,
-      "url": "https://www.infobae.com/sociedad/policiales/2026/08/15/denuncias-de-mala-praxis-y-falta-de-atencion-la-justicia-allano-la-clinica-mar-del-plata-y-secuestro-historias-clinicas/",
-      "fecha": "2026-08-15"
-    },
-    {
-      "titulo": "Tesla planifica desembarco con infraestructura de ventas en Argentina",
-      "resumen": "Tesla prepara su estrategia de desembarco en Argentina con establecimientos físicos de retail automotriz.",
-      "sector": "retail",
-      "provincia": "Buenos Aires",
-      "relevancia": 8,
-      "url": "https://www.iprofesional.com/autos/460830-cuando-empezara-tesla-a-vender-autos-en-argentina-y-como-sera-su-desembarco",
-      "fecha": "2026-08-20"
-    },
-    {
-      "titulo": "Emblemático supermercado con más de 1.000 sucursales busca vender su negocio en Argentina",
-      "resumen": "Gran cadena de supermercados explora opciones de venta de su operación minorista en Argentina.",
-      "sector": "retail",
-      "provincia": "Nacional",
-      "relevancia": 10,
-      "url": "https://www.iprofesional.com/negocios/460651-emblematico-supermercado-con-mas-1000-sucursales-busca-vender-su-negocio-en-argentina",
-      "fecha": "2026-08-01"
-    },
-    {
-      "titulo": "Kohler invierte US$ 4,5 millones y desembarca en Argentina",
-      "resumen": "Marca internacional de baños y cocinas realiza inversión para instalarse en el mercado argentino.",
-      "sector": "retail",
-      "provincia": "Nacional",
-      "relevancia": 9,
-      "url": "https://www.forbesargentina.com/negocios/otra-marca-internacional-llega-kohler-gigante-banos-cocinas-invierte-us-45-millones-desembarca-argentina-n95710",
-      "fecha": "2026-08-15"
-    },
-    {
-      "titulo": "Andreani convirtió a Córdoba en el hub logístico del interior",
-      "resumen": "Empresa de logística expande operaciones con nuevo centro de distribución en Córdoba para atender 20.000 pymes.",
-      "sector": "logistica",
-      "provincia": "Córdoba",
-      "relevancia": 9,
-      "url": "https://www.perfil.com/noticias/cordoba/andreani-convirtio-a-cordoba-en-el-hub-logistico-del-interior-y-ya-trabaja-con-mas-de-20000-pymes.phtml",
-      "fecha": "2026-08-10"
     }
   ]
 }
