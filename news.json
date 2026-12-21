@@ -1,6 +1,24 @@
 {
-  "generado": "2026-12-18T16:05:06.940Z",
+  "generado": "2026-12-21T19:41:16.365Z",
   "noticias": [
+    {
+      "titulo": "La oportunidad que abre la escasez de depósitos industriales de pequeñas dimensiones",
+      "resumen": "Análisis sobre la demanda creciente de depósitos industriales pequeños en Argentina, presentando oportunidad de inversión en construcción logística.",
+      "sector": "logistica",
+      "provincia": "Nacional",
+      "relevancia": 9,
+      "url": "https://www.infobae.com/inhouse/2026/12/18/la-oportunidad-que-abre-la-escasez-de-depositos-industriales-de-pequenas-dimensiones/",
+      "fecha": "2026-12-18"
+    },
+    {
+      "titulo": "El pionero de las oficinas flexibles corpo se lanza a conquistar el edificio más alto de Sudamérica",
+      "resumen": "Empresa de espacios de oficinas flexibles expandirá operaciones en el edificio más alto de Sudamérica ubicado en Argentina.",
+      "sector": "oficinas",
+      "provincia": "Nacional",
+      "relevancia": 9,
+      "url": "https://www.cronista.com/negocios/el-pionero-de-las-oficinas-flexibles-corpo-se-lanza-a-conquistar-el-edificio-mas-alto-de-sudamerica/",
+      "fecha": "2026-11-15"
+    },
     {
       "titulo": "Carrefour suma locales 24 horas y entregas por Mercado Libre",
       "resumen": "Carrefour expande su presencia en Argentina con apertura de nuevos locales 24 horas e integración logística.",
@@ -882,24 +900,6 @@
       "relevancia": 9,
       "url": "https://www.iprofesional.com/negocios/459548-la-nueva-y-gigante-tienda-de-nike-en-argentina-donde-queda-y-que-formato-trae",
       "fecha": "2026-08-30"
-    },
-    {
-      "titulo": "Cole Haan desembarca en Argentina con tienda en Galerías Pacífico",
-      "resumen": "Cole Haan abre su primera tienda física en Argentina ubicada en Galerías Pacífico con operaciones de retail.",
-      "sector": "retail",
-      "provincia": "Buenos Aires",
-      "relevancia": 8,
-      "url": "https://infonegocios.info/amp/default/cole-haan-desembarca-en-argentina-con-su-primera-tienda-en-galerias-pacifico-y-venta-online-propia",
-      "fecha": "2026-08-25"
-    },
-    {
-      "titulo": "Fred Perry llega a Argentina con nueva presencia física",
-      "resumen": "La marca británica Fred Perry inicia su desembarco en Argentina con apertura de tiendas retail.",
-      "sector": "retail",
-      "provincia": "Buenos Aires",
-      "relevancia": 8,
-      "url": "https://www.infobae.com/economia/2026/07/29/la-tradicional-marca-britanica-de-ropa-fred-perry-llega-a-la-argentina-como-sera-su-desembarco/",
-      "fecha": "2026-07-29"
     }
   ]
 }
