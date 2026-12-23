@@ -1,6 +1,15 @@
 {
-  "generado": "2026-12-21T19:41:16.365Z",
+  "generado": "2026-12-23T17:03:22.130Z",
   "noticias": [
+    {
+      "titulo": "La parrilla argentina más famosa de Miami sale de EE.UU.: el millonario plan para abrir 5 restaurantes en el país",
+      "resumen": "Restaurante de parrilla argentina planifica apertura de 5 locales en Argentina con inversión millonaria.",
+      "sector": "gastronomia",
+      "provincia": "Nacional",
+      "relevancia": 10,
+      "url": "https://www.cronista.com/negocios/la-parrilla-argentina-mas-famosa-de-miami-sale-de-eeuu-el-millonario-plan-para-abrir-5-restaurantes-en-el-pais/",
+      "fecha": "2026-11-15"
+    },
     {
       "titulo": "La oportunidad que abre la escasez de depósitos industriales de pequeñas dimensiones",
       "resumen": "Análisis sobre la demanda creciente de depósitos industriales pequeños en Argentina, presentando oportunidad de inversión en construcción logística.",
@@ -891,15 +900,6 @@
       "relevancia": 5,
       "url": "https://www.iprofesional.com/negocios/462941-la-marca-de-maquillaje-kiko-milano-llega-uruguay-y-no-descarta-un-desembarco-en-argentina",
       "fecha": "2026-08-14"
-    },
-    {
-      "titulo": "Nike abre nueva tienda gigante en Argentina",
-      "resumen": "Nike inaugura su nueva y gigante tienda física en Argentina con formato expandido de retail.",
-      "sector": "retail",
-      "provincia": "Buenos Aires",
-      "relevancia": 9,
-      "url": "https://www.iprofesional.com/negocios/459548-la-nueva-y-gigante-tienda-de-nike-en-argentina-donde-queda-y-que-formato-trae",
-      "fecha": "2026-08-30"
     }
   ]
 }
