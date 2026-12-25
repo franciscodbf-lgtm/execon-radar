@@ -1,6 +1,33 @@
 {
-  "generado": "2026-12-23T17:03:22.130Z",
+  "generado": "2026-12-25T17:05:58.727Z",
   "noticias": [
+    {
+      "titulo": "Abrió un nuevo supermercado de más de 2.100 metros cuadrados",
+      "resumen": "Inauguración de supermercado con superficie superior a 2.100 m² en Argentina",
+      "sector": "retail",
+      "provincia": "Nacional",
+      "relevancia": 9,
+      "url": "https://www.iprofesional.com/negocios/472895-abrio-un-nuevo-supermercado-de-mas-de-2100-metros-cuadrados",
+      "fecha": "2026-11-15"
+    },
+    {
+      "titulo": "Cinco marcas internacionales desembarcan en Rosario",
+      "resumen": "Desembarque de cinco marcas internacionales con apertura de nuevos locales en Rosario",
+      "sector": "retail",
+      "provincia": "Santa Fe",
+      "relevancia": 9,
+      "url": "https://fortuna.perfil.com/noticias/negocios/cinco-marcas-internacionales-desembarcan-en-rosario.phtml",
+      "fecha": "2026-11-10"
+    },
+    {
+      "titulo": "Otra marca icónica internacional desembarca en la Argentina: llega Moleskine",
+      "resumen": "Marca internacional Moleskine se instala en Argentina con nuevas sucursales",
+      "sector": "retail",
+      "provincia": "Nacional",
+      "relevancia": 8,
+      "url": "https://fortuna.perfil.com/noticias/negocios/otra-marca-iconica-internacional-desembarca-en-la-argentina-llega-moleskine.phtml",
+      "fecha": "2026-11-08"
+    },
     {
       "titulo": "La parrilla argentina más famosa de Miami sale de EE.UU.: el millonario plan para abrir 5 restaurantes en el país",
       "resumen": "Restaurante de parrilla argentina planifica apertura de 5 locales en Argentina con inversión millonaria.",
@@ -873,33 +900,6 @@
       "relevancia": 6,
       "url": "https://www.infobae.com/deportes/2026/08/08/el-comunicado-del-sanatorio-de-rosario-donde-estaba-internado-jorge-messi/",
       "fecha": "2026-08-08"
-    },
-    {
-      "titulo": "El Gobierno inhabilitó a 18 prepagas y obras sociales: cuáles son las prestadoras que dejarán de funcionar",
-      "resumen": "Regulación estatal sobre operadores de salud privada que afecta infraestructura sanitaria nacional.",
-      "sector": "salud",
-      "provincia": "Nacional",
-      "relevancia": 7,
-      "url": "https://www.infobae.com/economia/2026/08/20/el-gobierno-inhabilito-a-18-prepagas-y-obras-sociales-cuales-son-las-prestadoras-que-dejaran-de-funcionar/",
-      "fecha": "2026-08-20"
-    },
-    {
-      "titulo": "Marca internacional de tecnología, salud y bienestar desembarca con sus dispositivos en la Argentina",
-      "resumen": "Empresa internacional abre operaciones comerciales en Argentina para distribución de productos de salud.",
-      "sector": "otros",
-      "provincia": "Nacional",
-      "relevancia": 6,
-      "url": "https://www.cronista.com/infotechnology/gadgets/marca-internacional-de-tecnologia-salud-y-bienestar-desembarca-con-sus-dispositivos-en-la-argentina/",
-      "fecha": "2026-08-12"
-    },
-    {
-      "titulo": "Kiko Milano llega a Uruguay y no descarta un desembarco en Argentina",
-      "resumen": "Marca de maquillaje internacional planifica expansión hacia Argentina con apertura de locales.",
-      "sector": "retail",
-      "provincia": "Nacional",
-      "relevancia": 5,
-      "url": "https://www.iprofesional.com/negocios/462941-la-marca-de-maquillaje-kiko-milano-llega-uruguay-y-no-descarta-un-desembarco-en-argentina",
-      "fecha": "2026-08-14"
     }
   ]
 }
